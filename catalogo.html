@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo de Productos | SportZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">SportZone</div>
+        <div class="header-buscador">
+            <input type="text" placeholder="Buscar tenis, balones...">
+        </div>
+        <div class="nav-contenedor">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="ayuda.html">Ayuda</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div id="carrito-menu" class="carrito-icono" onclick="alert('Tu carrito tiene (' + contadorCarrito + ') productos. ¡Gracias por tu preferencia!');">🛒 Carrito (<span id="carrito-count">0</span>)</div>
+        </div>
+    </header>
+
+    <div class="contenedor">
+        <h2>Catálogo Oficial de Productos</h2>
+        <p style="color: #666; margin-bottom: 20px;">Explora nuestra línea premium de indumentaria y equipamiento. ¡Desliza hacia la derecha!</p>
+        
+        <div class="productos-grid">
+            
+            <div class="producto-tarjeta">
+                <img src="tenis.jpg" alt="Tenis Pro Running">
+                <h3>Tenis Pro Running 2026</h3>
+                <p>Amortiguación máxima y suela antiderrapante.</p>
+                <div class="precio">$1,899.00</div>
+                <button onclick="agregarAlCarrito('Tenis Pro Running')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+            <div class="producto-tarjeta">
+                <img src="tachones.jpg" alt="Tachones de Fútbol">
+                <h3>Tachones SpeedStrike FG</h3>
+                <p>Diseño aerodinámico con tacos cónicos.</p>
+                <div class="precio">$2,499.00</div>
+                <button onclick="agregarAlCarrito('Tachones SpeedStrike')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+            <div class="producto-tarjeta">
+                <img src="jersey.jpg" alt="Jersey Entrenamiento">
+                <h3>Jersey Entrenamiento</h3>
+                <p>Tela transpirable de alta tecnología.</p>
+                <div class="precio">$749.00</div>
+                <button onclick="agregarAlCarrito('Jersey Entrenamiento')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+            <div class="producto-tarjeta">
+                <img src="jersey_oficial.jpg" alt="Jersey Edición Especial">
+                <h3>Jersey Oficial Selección</h3>
+                <p>Tecnología de ventilación avanzada.</p>
+                <div class="precio">$1,699.00</div>
+                <button onclick="agregarAlCarrito('Jersey Oficial')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+            <div class="producto-tarjeta">
+                <img src="joggers.jpg" alt="Joggers Deportivos">
+                <h3>Joggers Deportivos Slim</h3>
+                <p>Ajuste perfecto y elásticos de alta resistencia.</p>
+                <div class="precio">$889.00</div>
+                <button onclick="agregarAlCarrito('Joggers Slim')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+            <div class="producto-tarjeta">
+                <img src="balon_futbol.jpg" alt="Balón de Fútbol">
+                <h3>Balón Profesional Nº 5</h3>
+                <p>Paneles termosellados y cámara de látex.</p>
+                <div class="precio">$1,299.00</div>
+                <button onclick="agregarAlCarrito('Balón Fútbol')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+            <div class="producto-tarjeta">
+                <img src="balon_basket.jpg" alt="Balón de Básquetbol">
+                <h3>Balón Basketball Street</h3>
+                <p>Caucho texturizado de alta durabilidad para asfalto.</p>
+                <div class="precio">$949.00</div>
+                <button onclick="agregarAlCarrito('Balón Basket')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+            <div class="producto-tarjeta">
+                <img src="espinilleras.jpg" alt="Espinilleras">
+                <h3>Espinilleras Armour Guard</h3>
+                <p>Placa frontal rígida de alta protección.</p>
+                <div class="precio">$450.00</div>
+                <button onclick="agregarAlCarrito('Espinilleras')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+            <div class="producto-tarjeta">
+                <img src="guantes.jpg" alt="Guantes de Portero">
+                <h3>Guantes GripMaster</h3>
+                <p>Látex alemán para un agarre brutal.</p>
+                <div class="precio">$1,150.00</div>
+                <button onclick="agregarAlCarrito('Guantes Portero')" class="btn btn-secundario">Añadir al Carrito</button>
+                <a href="contacto.html" class="btn">Comprar</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Tienda Deportiva. Diseñado por Equipo CONALEP Tlalpan I. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        
+        let contadorCarrito = 0;
+
+        
+        const carritoMenu = document.getElementById('carrito-menu');
+        const carritoCountText = document.getElementById('carrito-count');
+
+        
+        function agregarAlCarrito(nombreProducto) {
+            contadorCarrito++;
+
+            carritoCountText.innerText = contadorCarrito;
+
+            carritoMenu.classList.add('activo');
+
+            setTimeout(() => {
+                carritoMenu.classList.remove('activo');
+                setTimeout(() => { carritoMenu.classList.add('activo'); }, 100);
+            }, 300);
+
+            alert('¡Producto ' + nombreProducto + ' añadido al carrito!');
+        }
+    </script>
+
+</body>
+</html>
